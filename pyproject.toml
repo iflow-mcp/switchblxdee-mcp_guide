@@ -1,0 +1,32 @@
+[project]
+name = "iflow-mcp-switchblxdee-mcp-guide"
+version = "0.1.0"
+description = "MCP Guide - A demo MCP server with tools for search, math, and text operations"
+readme = "README.md"
+requires-python = ">=3.8"
+authors = [
+    { name = "switchblxdee" }
+]
+dependencies = [
+    "langchain-groq>=0.1.0",
+    "langchain-core>=0.3.0",
+    "langchain-community>=0.3.0",
+    "langchain>=0.3.0",
+    "langchain-mcp-adapters>=0.1.0",
+    "langgraph>=0.4.0",
+    "pydantic>=2.0.0",
+    "pydantic-settings>=2.0.0",
+    "python-dotenv>=1.0.0",
+    "mcp>=0.1.0",
+    "tavily-python>=0.3.0",
+]
+
+[project.scripts]
+iflow_mcp_switchblxdee_mcp_guide = "mcp_server:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["."]

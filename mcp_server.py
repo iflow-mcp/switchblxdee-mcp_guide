@@ -25,5 +25,9 @@ def greet(name: str) -> str:
     """Сгенерировать приветствие для пользователя по имени."""
     return f"Привет, {name}!"
 
-if __name__ == "__main__":
+def main():
+    """Entry point for the package script."""
     mcp.run(transport="stdio")
+
+if __name__ == "__main__":
+    main()
